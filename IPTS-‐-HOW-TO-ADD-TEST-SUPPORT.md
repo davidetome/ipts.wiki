@@ -19,7 +19,7 @@
 ## 3 IPTS Visual Studio project overview
 The IPTS is a Visual C# project based on the MS .NET Framework, its folder contains : 
 
-<img src ="../img/ipts/project.png"  >
+<img src ="../../assets/wiki/ipts/project.png">
 
 ### 3.1 iCubProductionTestSuite.sln
 This is the Visual Studio solution file, double click to open the project and browse the source code
